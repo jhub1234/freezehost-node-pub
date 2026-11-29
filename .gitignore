@@ -1,0 +1,8 @@
+launcher.log
+*.out
+tok
+cfg.yaml
+cloudflared
+nezha-agent
+xr/
+*.zip
