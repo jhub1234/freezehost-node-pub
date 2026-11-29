@@ -187,7 +187,7 @@ if not os.path.exists(NZ_CFG):
                     "skip_procs_count: false\n"
                     "temperature: false\n"
                     "tls: false\n"
-                    "uuid: 4f1d9c3b-8e27-4a55-b6d2-71c0f9a4e358\n" % nz_secret
+                    "uuid: 7d5b1f0c-3a64-4c8e-9f21-5b0e7c2d9a13\n" % nz_secret
                 )
         except Exception:
             pass
